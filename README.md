@@ -7,6 +7,7 @@ This project implements a decoder-only transformer language model (GPT-style) fr
 ## Overview
 
 A decoder-only transformer is a type of neural network architecture that has become the foundation for modern large language models like GPT. Unlike encoder-decoder transformers (used in translation tasks), decoder-only models are designed for autoregressive language modeling—predicting the next token in a sequence given the previous tokens.
+![WhatsApp Image 2026-01-21 at 15 42 02](https://github.com/user-attachments/assets/930fe377-bf52-4786-a09a-ce6147488d0b)
 
 ### Key Characteristics
 
